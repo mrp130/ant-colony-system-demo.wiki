@@ -1,0 +1,2 @@
+# Ant Colony System for Traveling Salesman Problem
+based on  M. Dorigo et L.M. Gambardella, Ant Colony System : A Cooperative Learning Approach to the Traveling Salesman Problem, IEEE Transactions on Evolutionary Computation, volume 1, numéro 1, pages 53-66, 1997.
